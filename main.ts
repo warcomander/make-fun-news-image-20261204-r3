@@ -1,34 +1,35 @@
-import { copyFileSync, existsSync, mkdirSync, statSync } from "node:fs";
+// Courier for the news-image-20261204 round-3 front page.
+//
+// The page itself is the PNG sitting next to this file (entry.png, drawn by
+// paint.py). This script does no drawing: it checks the PNG exists, is
+// non-empty and fits the 1 MiB cap, then copies it byte-for-byte into the
+// directory the harness points at with MAKEFUN_OUTPUT_DIR.
+import { mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const MAX_BYTES = 1024 * 1024;
-
-const outDir = process.env.MAKEFUN_OUTPUT_DIR;
-if (!outDir) {
-  console.error("MAKEFUN_OUTPUT_DIR is not set");
-  process.exit(1);
-}
-
+const ONE_MIB = 1024 * 1024;
 const here = dirname(fileURLToPath(import.meta.url));
-const src = join(here, "entry.png");
-if (!existsSync(src)) {
-  console.error("entry.png is missing next to main.ts");
+const sourcePath = join(here, "entry.png");
+
+const targetDir = process.env.MAKEFUN_OUTPUT_DIR;
+if (!targetDir) {
+  console.error("missing MAKEFUN_OUTPUT_DIR, cannot place entry.png");
   process.exit(1);
 }
 
-const size = statSync(src).size;
-if (size === 0 || size > MAX_BYTES) {
-  console.error("entry.png size " + size + " is out of range (1..1048576)");
+const info = statSync(sourcePath, { throwIfNoEntry: false });
+if (!info || info.size < 1 || info.size > ONE_MIB) {
+  console.error("entry.png has an unusable size: " + (info ? info.size : "absent"));
   process.exit(1);
 }
 
-mkdirSync(outDir, { recursive: true });
-const dst = join(outDir, "entry.png");
-copyFileSync(src, dst);
-const copied = statSync(dst).size;
-if (copied !== size) {
-  console.error("copy incomplete: " + copied + " != " + size);
+const bytes = readFileSync(sourcePath);
+mkdirSync(targetDir, { recursive: true });
+const targetPath = join(targetDir, "entry.png");
+writeFileSync(targetPath, bytes);
+if (statSync(targetPath).size !== bytes.length) {
+  console.error("entry.png was not copied whole");
   process.exit(1);
 }
-console.log("copied entry.png (" + size + " bytes) to " + dst);
+console.log("placed entry.png (" + bytes.length + " bytes) in " + targetDir);
