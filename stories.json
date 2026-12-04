@@ -1,0 +1,303 @@
+{
+ "also": [
+  {
+   "city": "BEIRUT",
+   "source": "Al Jazeera",
+   "text": "Hezbollah's court challenge fuels street protests"
+  },
+  {
+   "city": "TEHRAN",
+   "source": "Al Jazeera",
+   "text": "Iran calls US naval blockade worse than war"
+  },
+  {
+   "city": "DAMASCUS",
+   "source": "Al Jazeera",
+   "text": "US clears Syria to receive military aid"
+  },
+  {
+   "city": "KHARTOUM",
+   "source": "Al Jazeera",
+   "text": "UN chief condemns drone strike on Sudan aid site"
+  },
+  {
+   "city": "LAHORE",
+   "source": "Monitor",
+   "text": "Air quality hits 458 as smog worsens"
+  },
+  {
+   "city": "MUMBAI",
+   "source": "Monitor",
+   "text": "SpiceJet halts all flights as cash crisis deepens"
+  },
+  {
+   "city": "DHAKA",
+   "source": "Monitor",
+   "text": "Hasina postpones return to Bangladesh"
+  },
+  {
+   "city": "SUVA",
+   "source": "PINA",
+   "text": "Japan FM meets Pacific islands ministers"
+  },
+  {
+   "city": "PORT VILA",
+   "source": "PINA",
+   "text": "Vanuatu to lead global deep-sea science review"
+  },
+  {
+   "city": "CARACAS",
+   "source": "Al Jazeera",
+   "text": "González returns from exile to Venezuela"
+  },
+  {
+   "city": "BOGOTA",
+   "source": "Colombia News",
+   "text": "Police defuse bomb at Colombian toll plaza"
+  },
+  {
+   "city": "LONDON",
+   "source": "BBC",
+   "text": "UK confirms 1.7bn rail fleet deal"
+  },
+  {
+   "city": "NEW YORK",
+   "source": "WSJ",
+   "text": "Bitcoin falls to a two-year low near $52,000"
+  }
+ ],
+ "competition": "news-image-20261204",
+ "date": "Friday 4 December 2026",
+ "date_check": "NOT 4 DECEMBER, LEFT OUT: Warren Buffett dies (1 Dec) · US Senate passes Epstein bill (3 Dec) · Kyiv strikes kill at least 25 (2–3 Dec) · WMO: El Niño persists into 2027 (3 Dec) · Estonia shuts road borders (2 Dec) · Gukesh draws Game 8 (3 Dec) · Nepal declares 3,915 missing dead (3 Dec)",
+ "featured": [
+  {
+   "badge": "CONFIRMED",
+   "body": "13 killed in strikes on 2–3 Dec; flags at half-mast; a day of mourning on Friday.",
+   "headline": "Kyiv holds a day of mourning",
+   "kicker": "UKRAINE · EUROPE",
+   "n": 1,
+   "scene": "candles",
+   "source": "Reuters · AP · Kyiv Independent",
+   "why": "Daytime strikes now hit daily life in the capital."
+  },
+  {
+   "badge": "CLAIM",
+   "body": "IRGC: a tanker caught fire after a sea mine; 5th claim in 2 days; no ship named; US denies it.",
+   "headline": "Tehran claims more tankers hit sea mines",
+   "kicker": "IRAN · STRAIT OF HORMUZ",
+   "n": 2,
+   "scene": "tanker",
+   "source": "Reuters · IRGC via Fars · US/CENTCOM",
+   "why": "A fifth of the world's oil sails through this strait."
+  },
+  {
+   "badge": "CONFIRMED",
+   "body": "Home at dawn Friday by private train from Tianjin; first state visit to China since 1982 ends.",
+   "headline": "Kim returns home after China state visit",
+   "kicker": "KOREA · EAST ASIA",
+   "n": 3,
+   "scene": "train",
+   "source": "Reuters · KCNA · AFP",
+   "why": "The Beijing–Pyongyang axis strengthens ahead of the G20 in Miami."
+  },
+  {
+   "badge": "TODAY",
+   "body": "November payrolls Fri 13:30 UTC; consensus +86–92K vs +165K Oct; jobless 4.1%.",
+   "headline": "US jobs report due at 13:30 UTC",
+   "kicker": "UNITED STATES · ECONOMY",
+   "n": 4,
+   "scene": "jobs",
+   "source": "BLS · Reuters · Newsquawk",
+   "why": "The last big data point before the Fed decision on 9 Dec."
+  },
+  {
+   "badge": "OFFICIAL",
+   "body": "RBI lifts repo +50bps to 6.00%; 90% expected 25bps; Oct CPI 6.09% above 6%.",
+   "headline": "India surprises with half-point rate hike",
+   "kicker": "INDIA · ECONOMY",
+   "n": 5,
+   "scene": "bank",
+   "source": "Reuters · RBI",
+   "why": "Borrowing costs jump for 1.4bn people; growth outlook raised."
+  },
+  {
+   "badge": "CONFIRMED",
+   "body": "Grassroots unions strike Fri; trains halted 21:00 Thu–Fri; ~70,000 hit.",
+   "headline": "24-hour general strike stops trains, flights",
+   "kicker": "ITALY · LABOUR",
+   "n": 6,
+   "scene": "strike",
+   "source": "Transport Ministry",
+   "why": "Skeleton service only across Italy's transport network."
+  },
+  {
+   "badge": "CONFIRMED",
+   "body": "Sydney 39°C, west 40–41°C; total fire ban for Greater Sydney and surrounds.",
+   "headline": "Sydney's first big heatwave peaks, total fire ban",
+   "kicker": "AUSTRALIA · WEATHER",
+   "n": 7,
+   "scene": "heat",
+   "source": "Reuters · BoM",
+   "why": "The first major heatwave of the summer season."
+  },
+  {
+   "badge": "CONFIRMED",
+   "body": "VP Sara Duterte testifies at her own impeachment trial; verdict due by 18 Dec.",
+   "headline": "Duterte Day 49: Sara takes the stand",
+   "kicker": "PHILIPPINES · POLITICS",
+   "n": 8,
+   "scene": "gavel",
+   "source": "Philstar · Nikkei",
+   "why": "The trial of a sitting vice president, live in public."
+  },
+  {
+   "badge": "TODAY",
+   "body": "John Bolton is sentenced Friday 14:30 GMT; prosecutors sought 5 years.",
+   "headline": "Bolton faces sentencing Friday",
+   "kicker": "UNITED STATES · JUSTICE",
+   "n": 9,
+   "scene": "court",
+   "source": "AP · Reuters",
+   "why": "A former national security adviser, sentenced."
+  },
+  {
+   "badge": "OFFICIAL",
+   "body": "Federal Court: 12 sample tickets misled shoppers; penalties sought.",
+   "headline": "Court: Woolworths discounts not genuine",
+   "kicker": "AUSTRALIA · COURTS",
+   "n": 10,
+   "scene": "pricetag",
+   "source": "Reuters · ABC",
+   "why": "A landmark ruling on supermarket pricing."
+  },
+  {
+   "badge": "REPORTED",
+   "body": "Winter rain floods tent camps sheltering displaced families across Gaza.",
+   "headline": "Winter rain floods camps for displaced families",
+   "kicker": "GAZA · HUMANITARIAN",
+   "n": 11,
+   "scene": "tents",
+   "source": "Al Jazeera",
+   "why": "Thousands face the cold with nowhere dry to sleep."
+  },
+  {
+   "badge": "CONFIRMED",
+   "body": "World title Game 9 in Geneva; Sindarov leads 5–3; needs 2.5 more for the crown.",
+   "headline": "Game 9 today: Sindarov leads 5–3",
+   "kicker": "SWITZERLAND · CHESS",
+   "n": 12,
+   "scene": "chess",
+   "source": "FIDE · Chess.com",
+   "why": "One win away from a changing of the guard."
+  },
+  {
+   "badge": "OFFICIAL",
+   "body": "Phase five of the Phoenix campus breaks ground — a $265bn bet.",
+   "headline": "Trump breaks ground: TSMC Arizona",
+   "kicker": "UNITED STATES · CHIPS",
+   "n": 13,
+   "scene": "fab",
+   "source": "AP · Reuters",
+   "why": "The chip race moves onshore."
+  }
+ ],
+ "footer": "Every story above happened or was first reported on Friday 4 December 2026 (UTC). All maps and drawings are original vector drawn in code. Scenes are illustrations, not photographs.",
+ "headline_strip": "Kyiv mourns 13 killed in two days ◆ Kim Jong Un home at dawn after China visit ◆ US jobs report due at 13:30 UTC",
+ "kicker": "THE WORLD IN ONE DAY",
+ "legend": "CONFIRMED 2+ outlets · OFFICIAL agency/data · REPORTED aid/local tally · CLAIM unverified · TODAY scheduled",
+ "masthead_right": "26 STORIES · 6 CONTINENTS · TIMES UTC",
+ "numbers": [
+  {
+   "label": "killed in Kyiv, mourned Fri",
+   "value": "13"
+  },
+  {
+   "label": "US jobs report due",
+   "value": "13:30 UTC"
+  },
+  {
+   "label": "India repo rate, +0.50 pt",
+   "value": "6.00%"
+  },
+  {
+   "label": "Sydney west Fri, fire ban",
+   "value": "40–41°C"
+  },
+  {
+   "label": "Sindarov leads, Game 9 Fri",
+   "value": "5–3"
+  },
+  {
+   "label": "TSMC Arizona, Trump Fri",
+   "value": "$265BN"
+  }
+ ],
+ "numbers_label": "FRIDAY IN NUMBERS",
+ "pins": [
+  {
+   "lat": 50.4,
+   "lon": 30.5,
+   "n": 1
+  },
+  {
+   "lat": 27.0,
+   "lon": 56.5,
+   "n": 2
+  },
+  {
+   "lat": 39.0,
+   "lon": 118.0,
+   "n": 3
+  },
+  {
+   "lat": 38.9,
+   "lon": -77.0,
+   "n": 4
+  },
+  {
+   "lat": 28.6,
+   "lon": 77.2,
+   "n": 5
+  },
+  {
+   "lat": 41.9,
+   "lon": 12.5,
+   "n": 6
+  },
+  {
+   "lat": -33.9,
+   "lon": 151.2,
+   "n": 7
+  },
+  {
+   "lat": 14.6,
+   "lon": 121.0,
+   "n": 8
+  },
+  {
+   "lat": 38.9,
+   "lon": -77.0,
+   "n": 9
+  },
+  {
+   "lat": -33.9,
+   "lon": 151.2,
+   "n": 10
+  },
+  {
+   "lat": 31.5,
+   "lon": 34.5,
+   "n": 11
+  },
+  {
+   "lat": 46.2,
+   "lon": 6.1,
+   "n": 12
+  },
+  {
+   "lat": 33.4,
+   "lon": -112.0,
+   "n": 13
+  }
+ ]
+}
